@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "m-cubed-main",
+  "compatibility_date": "2026-12-17",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "."
+  },
+  // Required by `wrangler preview`, which Cloudflare runs on pull request branches
+  "previews": {}
+}
